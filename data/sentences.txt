@@ -1,0 +1,243 @@
+I like Python
+I like learning
+I study agents
+I like reading books
+I like reading stories
+I like writing code
+I like writing notes
+I like learning languages
+I like learning mathematics
+I like building models
+I like building applications
+I like testing programs
+I like testing ideas
+I like solving problems
+I like solving puzzles
+I like exploring data
+I like exploring libraries
+I like studying algorithms
+I like studying statistics
+I like sharing knowledge
+I like sharing examples
+I like asking questions
+I like finding patterns
+I enjoy reading books
+I enjoy reading stories
+I enjoy writing code
+I enjoy writing notes
+I enjoy learning languages
+I enjoy learning mathematics
+I enjoy building models
+I enjoy building applications
+I enjoy testing programs
+I enjoy testing ideas
+I enjoy solving problems
+I enjoy solving puzzles
+I enjoy exploring data
+I enjoy exploring libraries
+I enjoy studying algorithms
+I enjoy studying statistics
+I enjoy sharing knowledge
+I enjoy sharing examples
+I enjoy asking questions
+I enjoy finding patterns
+We are learning Python together
+We are learning Python every day
+We are learning statistics together
+We are learning statistics through examples
+We are learning probability together
+We are learning probability through experiments
+We are learning tokenization step by step
+We are learning tokenization through examples
+We are learning language modeling together
+We are learning language modeling through practice
+We are learning neural networks together
+We are learning neural networks through experiments
+We are learning attention step by step
+We are learning attention through examples
+We are learning data preparation together
+We are learning data preparation through practice
+We are learning model evaluation together
+We are learning model evaluation through experiments
+We are learning software design together
+We are learning software design through practice
+They are building a small model
+They are building a simple model
+They are building a text generator
+They are building a sentence generator
+They are building a data loader
+They are building a file reader
+They are building a shared tokenizer
+They are building a word tokenizer
+They are building a learning application
+They are building a practice application
+They are building a search tool
+They are building a writing tool
+They are building a training pipeline
+They are building an evaluation pipeline
+They are building a clear example
+They are building a useful example
+They are building a small library
+They are building a reusable library
+They are building a simple interface
+They are building a helpful interface
+The team reviews the training data
+The team reviews the test data
+The team reviews the model output
+The team reviews the generated output
+The team reviews the new code
+The team reviews the existing code
+The team reviews the error message
+The team reviews the warning message
+The team reviews the file contents
+The team reviews the folder structure
+The team reviews the experiment results
+The team reviews the evaluation results
+The team reviews the probability table
+The team reviews the frequency table
+The team reviews the sample sentences
+The team reviews the example prompts
+The team reviews the data quality
+The team reviews the model behavior
+The team reviews the latest changes
+The team reviews the project documentation
+The student reads a Python book
+The student reads a statistics book
+The student reads a short story
+The student reads a long story
+The student reads the model documentation
+The student reads the tokenizer documentation
+The student reads the training sentences
+The student reads the generated sentences
+The student reads an example program
+The student reads an example function
+The student reads a helpful explanation
+The student reads a detailed explanation
+The student reads the probability table
+The student reads the frequency table
+The student reads the experiment notes
+The student reads the lesson notes
+The student reads a research summary
+The student reads a project summary
+The student reads the error message
+The student reads the printed output
+The model predicts the next word
+The model predicts the next token
+The model predicts a possible word
+The model predicts a possible token
+The model predicts a sentence ending
+The model predicts a likely continuation
+The model predicts a common continuation
+The model predicts a short continuation
+The model predicts a new continuation
+The model predicts an observed follower
+The model predicts the end marker
+The model predicts a familiar phrase
+The model predicts a frequent word
+The model predicts a rare word
+The model predicts a candidate word
+The model predicts a candidate token
+The model predicts one word at a time
+The model predicts one token at a time
+The model predicts a follower from context
+The model predicts a continuation from context
+The loader reads the sentence file
+The loader reads the training file
+The loader reads the text file
+The loader reads the corpus file
+The loader reads a local file
+The loader reads a small file
+The loader reads a large file
+The loader reads a UTF-8 file
+The loader reads one line at a time
+The loader reads each line in order
+The loader reads sentences from disk
+The loader reads text from disk
+The loader reads the original sentences
+The loader reads the expanded sentences
+The loader reads the saved examples
+The loader reads the practice examples
+The loader reads the file contents
+The loader reads the complete corpus
+The loader reads the available sentences
+The loader reads the selected dataset
+We test the bigram model
+We test the trigram model
+We test the data loader
+We test the word tokenizer
+We test the prediction method
+We test the sampling method
+We test the generation method
+We test the probability calculation
+We test the count calculation
+We test the sentence ending
+We test an empty prompt
+We test a short prompt
+We test a long prompt
+We test an unknown context
+We test a known context
+We test the generation limit
+We test the file path
+We test the input validation
+We test the missing file case
+We test the blank line handling
+I study Python every morning
+I study Python every evening
+I study statistics every morning
+I study statistics every evening
+I study probability with examples
+I study probability with experiments
+I study algorithms with examples
+I study algorithms with practice
+I study language models carefully
+I study language models regularly
+I study neural networks carefully
+I study neural networks regularly
+I study tokenization with examples
+I study tokenization with practice
+I study data quality carefully
+I study data preparation regularly
+I study model evaluation carefully
+I study model evaluation regularly
+I study software design with examples
+I study software design with practice
+You can read the file
+You can read the output
+You can inspect the counts
+You can inspect the probabilities
+You can choose a model
+You can choose a prompt
+You can sample a word
+You can sample a token
+You can generate a sentence
+You can generate a continuation
+You can change the dataset
+You can change the word limit
+You can test an example
+You can test an unknown context
+You can compare the models
+You can compare the results
+You can save the sentences
+You can save the model
+You can review the code
+You can review the documentation
+We improve the training data
+We improve the test coverage
+We improve the model structure
+We improve the folder structure
+We improve the error messages
+We improve the printed results
+We improve the corpus quality
+We improve the sentence variety
+We improve the tokenizer behavior
+We improve the loader behavior
+We improve the generation process
+We improve the evaluation process
+We improve the prediction method
+We improve the sampling method
+We improve the project documentation
+We improve the example prompts
+We improve the input validation
+We improve the data preparation
+We improve the code readability
+We improve the experiment design

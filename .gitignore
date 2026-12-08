@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+
+# Linters & caches
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+
+# IDEs & OS
+.idea/
+.vscode/
+.DS_Store
