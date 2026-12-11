@@ -1,7 +1,12 @@
+from sympy.stats.rv import probability
+
 from models.bigram import NextWordPredict
 from models.trigram import TrigramLanguageModel
+from strategies.backoff import BackoffStrategy
 from pathlib import Path
 from data_io.corpus_loader import CorpusLoader
+from generation.text_generator import TextGenerator
+from tokenization.whitespace import WhitespaceTokenizer
 
 
 def run_bigram_demo(sentences):
@@ -40,6 +45,40 @@ def run_trigram_demo(sentences):
         print(model.generate_text("I like python "))
 
 
+def run_backoff_test(sentences):
+
+    bigram_model = NextWordPredict(sentences)
+    trigram_model = TrigramLanguageModel(sentences)
+
+    strategy = BackoffStrategy(bigram_model, trigram_model)
+
+    word , probability, model_name = strategy.sample_next_word("I","love")
+    print("Selected word:", word)
+    print("Probability:", probability)
+    print("Model used:", model_name)
+    print('------------------\n')
+
+
+    print("""
+    Loaded sentences
+    ↓
+    Bigram model + Trigram model
+    ↓
+    BackoffStrategy ──────┐
+        ├──→ TextGenerator → completed text
+    WhitespaceTokenizer ─┘
+    
+    """)
+
+    tokenizer = WhitespaceTokenizer()
+
+    generator = TextGenerator(strategy=strategy, tokenizer=tokenizer , end_token=trigram_model.end_token)
+
+    generator_text = generator.generate_next_word(
+        prompt="I like",
+        max_new_words=10)
+    print("Generated text:", generator_text)
+
 
 if __name__ == "__main__":
     project_dir = Path(__file__).resolve().parent
@@ -53,3 +92,5 @@ if __name__ == "__main__":
     print("=========== Trigram Demo ===========\n")
     run_trigram_demo(sentences)
 
+    print("=========== Backoff Demo ===========\n")
+    run_backoff_test(sentences)
