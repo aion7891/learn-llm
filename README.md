@@ -1,6 +1,6 @@
 # learn-llm
 
-A lightweight, from-scratch Python project for learning foundational language modeling concepts using **Bigram** and **Trigram** statistical n-gram models—built with zero external runtime dependencies.
+A from-scratch Python project for learning statistical language modeling. The bigram and trigram demos use only the Python standard library.
 
 ## Overview
 
@@ -10,27 +10,20 @@ A lightweight, from-scratch Python project for learning foundational language mo
 - **Tokenization** (`tokenization/whitespace.py`): Splits sentences into word tokens using whitespace tokenization.
 - **Bigram Language Model** (`models/bigram.py`): `NextWordPredict` models $P(w_t \mid w_{t-1})$ using a single previous word as context, supporting greedy prediction (`predict`), weighted probabilistic sampling (`sample_next_word`), and autoregressive generation (`generate_next_word`).
 - **Trigram Language Model** (`models/trigram.py`): `TrigramLanguageModel` models $P(w_t \mid w_{t-2}, w_{t-1})$ using a two-word context window, supporting greedy prediction (`predict`), weighted sampling (`sample_next_word`), and text generation (`generate_text`).
+- **Smoothed Trigram Model** (`models/smoothed_trigram.py`): Uses add-one smoothing to give every vocabulary token a nonzero probability for a known two-word context.
+- **Backoff and Generation** (`strategies/backoff.py`, `generation/text_generator.py`): Backoff tries the trigram model first and falls back to the bigram model when the two-word context has no prediction. The generator applies that strategy until it reaches the end token, runs out of predictions, or reaches the word limit.
 
 ## Project Structure
 
 ```text
 learn-llm/
-├── data/
-│   └── sentences.txt          # Sample training corpus (243 sentences)
-├── data_io/
-│   ├── __init__.py
-│   └── corpus_loader.py       # CorpusLoader for reading sentence files
-├── models/
-│   ├── __init__.py
-│   ├── bigram.py              # NextWordPredict (Bigram language model)
-│   └── trigram.py             # TrigramLanguageModel (Trigram language model)
-├── tokenization/
-│   ├── __init__.py
-│   └── whitespace.py          # WhitespaceTokenizer
-├── main.py                    # Entry point running Bigram & Trigram demos
-├── pyproject.toml             # Project metadata (Python >= 3.14)
-├── uv.lock                    # uv lockfile
-└── README.md
+├── main.py                    # N-gram demos
+├── data/sentences.txt         # Training corpus
+├── data_io/corpus_loader.py   # UTF-8 sentence loading
+├── models/                   # Bigram, trigram, and smoothed trigram
+├── strategies/backoff.py     # Trigram-to-bigram backoff
+├── generation/text_generator.py
+└── tokenization/whitespace.py
 ```
 
 ## Prerequisites
@@ -61,17 +54,14 @@ Or using Python directly:
 python3 main.py
 ```
 
+By default `main.py` runs the smoothed trigram with bigram backoff. To try another demo, change the call at the end of `main()` to `run_bigram_demo(sentences)`, `run_trigram_demo(sentences)`, `run_backoff_test(sentences)`, or `run_smoothed_trigram_demo(sentences)`.
+
 ### Example Output
 
 ```text
-=========== Bigram Demo ===========
+=========== Smoothed Trigram with Backoff Demo ===========
 
-I like testing programs
-=========== Trigram Demo ===========
-
-I like learning mathematics
-you like
-I like python
+Generated text: I like pipeline
 ```
 
 *(Output varies between runs because next-word generation uses weighted random sampling.)*
